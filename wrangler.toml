@@ -1,0 +1,15 @@
+name = "gorgon-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# KV namespace binding. Replace `id` with the value returned by:
+#   wrangler kv:namespace create GORGON_KV
+# OR create via Cloudflare dashboard (Workers > KV) and paste the namespace ID here.
+[[kv_namespaces]]
+binding = "GORGON_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# Secret (do NOT put in this file):
+#   wrangler secret put DEVICE_TOKEN
+# OR set in Cloudflare dashboard > Worker > Settings > Variables and Secrets.
+# Generate a strong value: `openssl rand -hex 32`
