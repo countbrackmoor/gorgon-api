@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this file.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] - 2026-06-27
+
+### Fixed
+- Replaced `REPLACE_WITH_KV_NAMESPACE_ID` placeholder in `wrangler.toml` with real KV namespace ID (`4215a43d09084f0980c8edd5d1dde6e0`). Unblocks first successful deploy via the GitHub → Cloudflare auto-deploy pipeline.
+
 ## [0.1.0] - 2026-06-26
 
 ### Added

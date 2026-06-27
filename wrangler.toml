@@ -2,12 +2,12 @@ name = "gorgon-api"
 main = "src/index.js"
 compatibility_date = "2025-01-01"
 
-# KV namespace binding. Replace `id` with the value returned by:
-#   wrangler kv:namespace create GORGON_KV
-# OR create via Cloudflare dashboard (Workers > KV) and paste the namespace ID here.
+# KV namespace binding. Bound to the real namespace ID below.
+# To rotate or recreate: `wrangler kv:namespace create GORGON_KV` (or via Cloudflare dashboard),
+# then update the id field here.
 [[kv_namespaces]]
 binding = "GORGON_KV"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "4215a43d09084f0980c8edd5d1dde6e0"
 
 # Secret (do NOT put in this file):
 #   wrangler secret put DEVICE_TOKEN
